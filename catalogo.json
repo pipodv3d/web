@@ -11,5 +11,18 @@
       "imagenes/piezas/whatsapp-image-2026-03-10-at-110505-am-1.jpeg"
     ],
     "makerworld": "https://makerworld.com/es/models/2506544-vader-swinging-hueforge#profileId-2755934"
+  },
+  {
+    "id": "ec830e00-39c4-4725-b8f3-bdaecdcf9ac0",
+    "nombre": "Afrodita A",
+    "categoria": "Anime/Cómic",
+    "descripcion": "Fanart del robot Afrodita A, compañera del fantástico Mazinger Z",
+    "precioOrientativo": "30,00 €",
+    "medidas": "116 x 116 x 300 mm",
+    "disponibilidad": "Bajo consulta",
+    "imagenes": [
+      "imagenes/piezas/afrodita.jpg"
+    ],
+    "makerworld": "https://makerworld.com/es/models/723391-aphrodite-a-afrodita-a-mazinger-z#profileId-654430"
   }
 ]
